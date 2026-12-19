@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://duo-arcade.lovable.app/$1"
+    }
+  ]
+}
