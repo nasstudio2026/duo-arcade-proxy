@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/*"
+  to = "https://duo-arcade.lovable.app/:splat"
+  status = 200
+  force = true
